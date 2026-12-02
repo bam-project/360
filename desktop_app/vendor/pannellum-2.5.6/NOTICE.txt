@@ -1,0 +1,10 @@
+Pannellum 2.5.6 by Matthew Petroff
+License: MIT; see COPYING in this directory.
+
+Unmodified distribution assets downloaded from:
+https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js
+https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css
+https://cdn.jsdelivr.net/npm/pannellum@2.5.6/COPYING
+
+The application embeds these files directly into the panorama iframe.
+No CDN connection is required at runtime.

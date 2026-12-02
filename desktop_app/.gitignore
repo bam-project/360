@@ -1,0 +1,11 @@
+# Captured pictures, panoramas, and set metadata
+/pictures/
+
+# Local app preferences
+/settings.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
